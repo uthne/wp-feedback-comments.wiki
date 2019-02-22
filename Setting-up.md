@@ -6,4 +6,10 @@ To use the custom hook you'll have to get your favorite developer add the hook t
 
 &lt;?php do_action('fc_feedback_hook'); ?&gt;.
 
-If you don't have a developer laying around try using the shortcode (see Shoortcodes).
+If you don't have a developer laying around try using the shortcode (see Shoortcodes).  
+  
+
+![Setting up](images/setup.png)  
+
+  
+You should also Stop the Comments feed. If you don't tick this box, approved comments will show up in the sites RSS-stream.
