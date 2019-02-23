@@ -1,5 +1,6 @@
-This software is free to use, but if you like this plugin and use it you can donate to support my work with a small donation. Donate any amount you feel appropriate with PayPal by following the link below.
+I am an avid user of free and open software. Most of the time I just use the software, as free and open is intended. Some times I contribute with translations or code, and sometimes I make a small donation.
 
+You can donate whatever you feel appropriate by following the link below, or just hide the donation reminder in settings.
 Just make absolutely sure you DON'T tick the box saying "Make this a monthly donation". 
 
 [![Donate with PayPal](images/paypal.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=uthne@mac.com&lc=US&item_name=Donate+to+Feedback+Comments+plugin&no_note=0&cn=&curency_code=USD&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted)  
