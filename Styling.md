@@ -4,7 +4,7 @@ You can abbreviate regular style like ‘far fa-utensils’ to just ‘fa-utensi
 
 You can find [more symbols here](https://fontawesome.com/icons?d=gallery).
 
-You can style using your own CCS stylesheet by turning off the internal CSS styles and linking to the URL of your own css file or including the styles in your theme css file. A good starting point would be to copy the styles from front-feedback-styles.css.  
+Modern CSS can be very convoluted and complex, and you may not be able to style your thumbs up/down the way you like with the settings. You can style using your own CCS stylesheet by turning off the internal CSS styles and linking to the URL of your own css file or including the styles in your theme css file. A good starting point would be to copy the styles from front-feedback-styles.css.  
 
 
 ![Options for styling](images/styling.png)
